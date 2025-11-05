@@ -1,2 +1,2 @@
 Bienvenue, 
-à tous ceux qui regardent ceci. Nous avons fait notre projet et on va expliquer comment et pourquoi cela fonctionne ainsi, 
+à tous ceux qui regardent ceci. Nous avons fait notre projet et on va expliquer comment et pourquoi cela fonctionne ainsi, La roulette est un jeu de hasard dans lequel chaque joueur parie sur le numéro qui sera tiré par le croupier. Nous Avons un système de meilleurs joueurs où vous pouvez vous inscrire o^pour voir votre score parmi les autres joueurs.
