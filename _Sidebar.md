@@ -1,4 +1,4 @@
-# Mon menu
+# Sommaire
 * [Présentation Projet BlackJack][home]
 * [Les règles du BlackJack][Régles]
 * [Créations de compte, leaderboard, etc][compte]
