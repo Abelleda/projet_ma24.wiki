@@ -1,3 +1,6 @@
 # Mon menu
 * [Présentation Projet BlackJack][home]
 * [Les règles du BlackJack][Régles]
+
+[home]: https://github.com/Abelleda/projet_ma24.wiki.git
+[Régles]: https://github.com/Abelleda/projet_ma24.wiki.git
