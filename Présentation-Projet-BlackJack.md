@@ -1,4 +1,4 @@
-Bienvenue à toutes les personnes qui passeront par ici !
+### Bienvenue à toutes les personnes qui passeront par ici !
 
 Dans le cadre de ce projet, nous allons développer un jeu de BlackJack. Nous sommes une équipe de trois : Abel, Adel et Pavlo.
 Nous disposons d’un total de 24 heures, réparties en plusieurs périodes sur la semaine, pour mener à bien ce projet.
