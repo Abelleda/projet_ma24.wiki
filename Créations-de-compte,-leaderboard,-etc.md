@@ -9,7 +9,7 @@ La longueur du nom sera limitée à 20 caractères afin d’optimiser l’espace
 Le mot de passe devra contenir au minimum 7 caractères et sera limité à 30 caractères.
 Pour renforcer la sécurité, le jeu encouragera l’utilisation de caractères spéciaux, de chiffres et de lettres (majuscules et minuscules).
 
-## Leaderboard:
+# Leaderboard:
 
 Le leaderboard permettra de classer les joueurs du meilleur au moins performant.
 D’autres classements seront également disponibles :
