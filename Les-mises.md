@@ -7,8 +7,12 @@ Ces limites varient selon l’établissement et le type de table.
 Mise minimale : montant le plus faible que le joueur doit placer pour participer à une main.
 Exemple : 5 €, 10 €, 20 €, selon la table.
 
+Les mises minimale qu'on utilisera sera de 10 €.
+
 Mise maximale : montant le plus élevé autorisé pour une main.
 Exemple : 200 €, 500 €, 1 000 €, voire plus dans les salles VIP.
+
+les mises maximale qu'on utilisera sera de 500 €.
 
 Les joueurs doivent respecter ces seuils à chaque distribution de cartes.
 
@@ -16,7 +20,7 @@ Les joueurs doivent respecter ces seuils à chaque distribution de cartes.
 
 Les mises sont effectuées à l’aide de jetons de casino, de différentes couleurs et valeurs.
 
-### 2.1. Valeurs des jetons (exemples classiques)
+### 2.1. Valeurs des jetons 
 
 Blanc : 1 €
 
@@ -27,7 +31,6 @@ Vert : 25 €
 Noir : 100 €
 
 Violet : 500 €
-(Les valeurs peuvent changer selon les casinos.)
 
 ### 2.2. Comment placer une mise
 
@@ -89,3 +92,5 @@ Il ne peut jamais dépasser 500 € sur une main.
 S’il décide de doubler, sa mise de 10 € devient 20 €.
 
 S’il split une paire, il devra poser 10 € supplémentaires.
+
+correction: ChatGPT
