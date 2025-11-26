@@ -3,7 +3,7 @@
 * [Les règles du BlackJack][Régles]
 * [Créations de compte, leaderboard, etc][compte]
 * [Avancement du projet][avancement]
-* [les mises][mises]
+* [Les mises][mises]
 
 [home]: https://github.com/Abelleda/projet_ma24/wiki/Pr%C3%A9sentation-Projet-BlackJack
 [Régles]: https://github.com/Abelleda/projet_ma24/wiki/Les-r%C3%A8gles-du-BlackJack
