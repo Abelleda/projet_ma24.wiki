@@ -56,7 +56,7 @@ Certaines décisions du joueur peuvent entraîner une mise supplémentaire :
 
 Le joueur double sa mise initiale et reçoit une seule carte supplémentaire.
 
-# 4.2. Split
+###  4.2. Split
 
 Lorsqu’il reçoit une paire, le joueur peut créer deux mains distinctes.
 Il doit alors ajouter une mise équivalente à sa mise de départ.
