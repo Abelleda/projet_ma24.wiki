@@ -1,4 +1,4 @@
-###  Mises au Blackjack
+#  Mises au Blackjack
 ## 1. Mise minimale et mise maximale
 
 Dans les casinos, chaque table de blackjack impose une mise minimale et une mise maximale.
@@ -16,7 +16,7 @@ Les joueurs doivent respecter ces seuils à chaque distribution de cartes.
 
 Les mises sont effectuées à l’aide de jetons de casino, de différentes couleurs et valeurs.
 
-# 2.1. Valeurs des jetons (exemples classiques)
+### 2.1. Valeurs des jetons (exemples classiques)
 
 Blanc : 1 €
 
@@ -29,7 +29,7 @@ Noir : 100 €
 Violet : 500 €
 (Les valeurs peuvent changer selon les casinos.)
 
-# 2.2. Comment placer une mise
+### 2.2. Comment placer une mise
 
 Le joueur place ses jetons dans le cercle de mise devant lui.
 
@@ -52,7 +52,7 @@ Changer la valeur de leur pari
 
 Certaines décisions du joueur peuvent entraîner une mise supplémentaire :
 
-# 4.1. Double (Double Down)
+###  4.1. Double (Double Down)
 
 Le joueur double sa mise initiale et reçoit une seule carte supplémentaire.
 
@@ -61,7 +61,7 @@ Le joueur double sa mise initiale et reçoit une seule carte supplémentaire.
 Lorsqu’il reçoit une paire, le joueur peut créer deux mains distinctes.
 Il doit alors ajouter une mise équivalente à sa mise de départ.
 
-# 4.3. Assurance
+###  4.3. Assurance
 
 Lorsque le croupier montre un As, le joueur peut acheter une assurance.
 Il s’agit d’une mise séparée, généralement égale à la moitié de la mise initiale.
