@@ -2,13 +2,13 @@ Nous avons développé notre projet en programmant en Python à l’aide de Visu
 
 Chaque membre du groupe a contribué à une partie spécifique du travail :
 
-### Abel
+### Abel:
 Il s’est occupé de la création et de la rédaction du Wiki,
 
-### Pavlo
+### Pavlo:
 IL a développé le jeu,
 
-### Adel
+### Adel:
 Il a réalisé le leaderboard ainsi que la base de données.
 
 Grâce à cette organisation, nous avons pu avancer efficacement et maintenir une bonne structure de développement tout au long du projet.
