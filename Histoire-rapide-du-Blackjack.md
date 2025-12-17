@@ -30,7 +30,7 @@ tout en conservant un avantage mathématique pour le casino
 
 C’est l’un des équilibres clés du jeu moderne.
 
-Que signifie exactement 3:2 ?
+### Que signifie exactement 3:2 ?
 
 Cela veut dire que :
 
