@@ -30,6 +30,24 @@ tout en conservant un avantage mathématique pour le casino
 
 C’est l’un des équilibres clés du jeu moderne.
 
+Que signifie exactement 3:2 ?
+
+Cela veut dire que :
+
+pour 2 mises, tu gagnes 3
+
+soit 1,5 fois ta mise
+
+Exemple simple :
+
+Tu mises 10 €
+
+Tu fais un Blackjack naturel
+
+Le casino te paie 15 €
+
+Tu récupères au total 25 € (ta mise + le gain)
+
 # L’ère des mathématiques
 
 Au XXᵉ siècle, des joueurs commencent à analyser le Blackjack de façon scientifique :
