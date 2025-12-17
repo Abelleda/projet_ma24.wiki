@@ -90,4 +90,6 @@ donne au joueur l’illusion (partielle) du contrôle
 
 repose sur des règles simples mais une profondeur réelle
 
-👉 C’est l’un des rares jeux de casino où bien jouer a un vrai impact, même si le hasard reste roi.
+ C’est l’un des rares jeux de casino où bien jouer a un vrai impact, même si le hasard reste roi.
+
+correction faute et idée ChatGPT
